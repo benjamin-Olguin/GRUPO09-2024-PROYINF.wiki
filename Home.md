@@ -1,3 +1,3 @@
 # Wiki Grupo 09
 
-Los elements trabajados son los siguientes:
+Los elementos trabajados son los siguientes:
