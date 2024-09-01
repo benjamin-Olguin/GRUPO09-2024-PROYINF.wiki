@@ -1,4 +1,5 @@
 Los actores relevantes al Software son:
-Clientes/Lectores
-Editores
-Administradores
+
+* Clientes/Lectores
+* Editores
+* Administradores
