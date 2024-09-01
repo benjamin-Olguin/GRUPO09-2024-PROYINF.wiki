@@ -4,4 +4,6 @@ Los elementos trabajados son los siguientes:
 
 * [Actores relevantes y diagramas de contexto](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 
-*[Modelo de dominio](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Modelo-de-dominio)
+* [Modelo de dominio](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Modelo-de-dominio)
+
+* [Objetivos y criterios de exito](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Objetivos-y-criterios-de-éxito)
