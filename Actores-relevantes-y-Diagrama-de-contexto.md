@@ -5,5 +5,6 @@
 * Administradores: Los que gestionan el contenido que se muestra y no en el software (?)
 
 ## El diagrama de contexto creado según estos actores es:
-![bEDlSoL](https://github.com/user-attachments/assets/0adf645b-8a47-42d5-8f9e-362a92e336b9)
+![9ZtioG0](https://github.com/user-attachments/assets/c857946c-b624-4937-8afc-71e3b4b32ef9)
+
 
