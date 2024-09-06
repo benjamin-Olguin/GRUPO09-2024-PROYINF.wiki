@@ -7,6 +7,6 @@
 * Inteligencia Artificial (I.A.): Recibe artículos y los re-redacta para luego crear los boletines.
 
 ## El diagrama de contexto creado según estos actores es:
-![9ZtioG0](https://github.com/user-attachments/assets/c857946c-b624-4937-8afc-71e3b4b32ef9)
+![OPsf5LE](https://github.com/user-attachments/assets/2f7aa207-d724-4833-bb79-469ee4976f3a)
 
 
