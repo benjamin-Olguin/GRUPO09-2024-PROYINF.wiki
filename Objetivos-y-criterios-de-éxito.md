@@ -22,3 +22,4 @@
 * El sistema debe ser fácil de usar tanto para personas con experiencia agrícola como para aquellas sin conocimientos previos.
 * El diseño debe ser intuitivo, permitiendo que los usuarios ingresen sus datos y reciban recomendaciones precisas sin complicaciones.
 ### Alineación con los objetivos estratégicos de FIA y el gobierno chileno :
+* El contenido y análisis generados por la plataforma deben estar alineados con las estrategias de desarrollo agrícola y sostenible del gobierno chileno, garantizando que las recomendaciones sean aplicables y beneficiosas para el sector
