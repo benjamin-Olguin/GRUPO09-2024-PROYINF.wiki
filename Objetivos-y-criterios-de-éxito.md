@@ -1,7 +1,7 @@
 # Estos son los Objetivos y criterios de éxito:
 
 ## Objetivos
- ###Desarrollar un Sistema de Vigilancia e Inteligencia Estratégica :
+ ### Desarrollar un Sistema de Vigilancia e Inteligencia Estratégica :
 * Crear un sistema que permita seleccionar y analizar información relevante relacionada con el sector agrícola, utilizando fuentes validadas como patentes, publicaciones y boletines.
 * El sistema debe ayudar a resolver problemas emergentes del sector agrícola mediante inteligencia artificial y análisis de tendencias del mercado.
  **Automatizar Generación de Boletines :**
