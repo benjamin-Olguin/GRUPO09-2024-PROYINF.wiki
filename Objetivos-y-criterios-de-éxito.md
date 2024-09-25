@@ -5,8 +5,8 @@
 * Crear un sistema que permita seleccionar y analizar información relevante relacionada con el sector agrícola, utilizando fuentes validadas como patentes, publicaciones y boletines.
 * El sistema debe ayudar a resolver problemas emergentes del sector agrícola mediante inteligencia artificial y análisis de tendencias del mercado.
 ### Automatizar Generación de Boletines :
-* La IA generará boletines y preanálisis sobre temas como el uso de terrenos, recomendaciones de cultivos, tendencias de mercado, clima y emergencias.
-* Este proceso debe ser eficiente, reduciendo el tiempo de creación del boletín a 2 o 3 días como máximo.
+* El sistema generará boletines y preanálisis sobre temas como el uso de terrenos, recomendaciones de cultivos, tendencias de mercado, clima y 
+emergencias. Este proceso debe ser eficiente, reduciendo el tiempo de creación del boletín a 2 o 3 días como máximo.
 ### Facilitar el acceso a información estratégica y especifica a personas con y sin conocimientos agrícolas :
 * La plataforma debe ser accesible tanto para expertos (agronomistas) como para personas sin conocimientos agrícolas.
 * Los usuarios podrán recibir recomendaciones personalizadas según las características de su terreno o necesidades específicas.
