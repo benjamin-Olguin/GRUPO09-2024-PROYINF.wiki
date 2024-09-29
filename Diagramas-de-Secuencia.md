@@ -2,7 +2,7 @@
 
 Diagrama:
 
-![image](https://github.com/user-attachments/assets/788471b3-c910-40b9-9d5f-8097cd8fc0ea)
+![image](https://github.com/user-attachments/assets/7656a84c-0e99-4855-ad64-021cd8797fce)
 
 Este diagrama solucionaría la situacion que se presenta en la historia de usuario 1, donde el usuario solicita algún artículo (ya sea con un tag, o por nombre) y el sistema le devuelve el artículo, además de tener el feedback de que su solicitud está en proceso. 
 
