@@ -13,6 +13,7 @@ Diagrama:
 
 ![Diagrama_HU2](https://github.com/user-attachments/assets/b97ec432-9edf-4bf7-be07-23abf6bb7081)
 
+Este diagrama de secuencia muestra cómo un administrador accede a la sección de gestión de contenido para modificar o crear un artículo en la plataforma. En cada caso, el sistema actualiza la base de datos, envía confirmaciones, y muestra los cambios en tiempo real.
 
 ## [Historia de Usuario 3](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/2)
 
