@@ -19,5 +19,5 @@ Diagrama:
 
 Diagrama:
 
-![image](https://github.com/user-attachments/assets/d27e2993-042f-40c9-a4f4-3f72d1b66e95)
+![image](https://github.com/user-attachments/assets/48af285e-008a-43df-b7fb-44a48004eb03)
 
