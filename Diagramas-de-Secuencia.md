@@ -22,3 +22,4 @@ Diagrama:
 
 ![image](https://github.com/user-attachments/assets/48af285e-008a-43df-b7fb-44a48004eb03)
 
+Representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
