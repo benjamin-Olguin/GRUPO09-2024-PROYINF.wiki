@@ -11,7 +11,7 @@ Este diagrama solucionaría la situacion que se presenta en la historia de usuar
 
 Diagrama:
 
-![image](https://github.com/user-attachments/assets/ba4eaff1-7d23-461e-8c2e-05a3dfce673e)
+![Diagrama_HU2](https://github.com/user-attachments/assets/9c93f2cc-0c17-4c9f-8a04-96b9e28f5b67)
 
 
 ## [Historia de Usuario 3](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/2)
