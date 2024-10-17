@@ -19,11 +19,9 @@ Este diagrama de secuencia muestra cómo un administrador accede a la sección d
 
 ## [Historia de Usuario 3](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/2)
 
-
 Diagrama:
 
-![H3](https://github.com/user-attachments/assets/29556927-7b41-4084-b815-7036c1215a3d)
-
+## [Historia de Usuario 1](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/4)
 
 Este diagrama de secuencia representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
 
