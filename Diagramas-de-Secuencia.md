@@ -12,7 +12,8 @@ Este diagrama solucionaría la situacion que se presenta en la historia de usuar
 
 Diagrama:
 
-![H2](https://github.com/user-attachments/assets/c8469577-cff5-4be5-a174-84569223140e)
+![H2](https://github.com/user-attachments/assets/5dcd9004-499a-4512-874d-897b6846f15c)
+
 
 
 Este diagrama de secuencia muestra cómo un administrador accede a la sección de gestión de contenido para modificar o crear un artículo en la plataforma. En cada caso, el sistema actualiza la base de datos, envía confirmaciones, y muestra los cambios en tiempo real.
@@ -26,6 +27,8 @@ El colaborador puede enviar informes detallados sobre las tendencias y desarroll
 
 ## [Historia de Usuario 4](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/4)
 Diagrama:
+
+![H4](https://github.com/user-attachments/assets/0bfc11a0-aec8-4c43-9e8f-bc588289175a)
 
 
 Este diagrama de secuencia representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
