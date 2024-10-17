@@ -23,7 +23,7 @@ Diagrama:
 
 
 
-## [Historia de Usuario 1](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/4)
+## [Historia de Usuario 4](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/4)
 
 Este diagrama de secuencia representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
 
