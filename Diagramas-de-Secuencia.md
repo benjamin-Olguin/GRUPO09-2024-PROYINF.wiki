@@ -21,7 +21,7 @@ Este diagrama de secuencia muestra cómo un administrador accede a la sección d
 
 Diagrama:
 
-
+El colaborador puede enviar informes detallados sobre las tendencias y desarrollos del sector agrícola. El sistema verificará la validez de los informes y los actualizará en la base de datos. Además, si se detectan errores en el informe, el colaborador recibirá un feedback inmediato para corregirlos, garantizando que el contenido publicado sea preciso y relevante para los usuarios.
 
 ## [Historia de Usuario 4](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/4)
 
