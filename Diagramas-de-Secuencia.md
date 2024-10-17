@@ -2,7 +2,8 @@
 
 Diagrama:
 
-![image](https://github.com/user-attachments/assets/7656a84c-0e99-4855-ad64-021cd8797fce)
+![H1](https://github.com/user-attachments/assets/02df3e89-e057-49d9-993f-e6c58bca98ed)
+
 
 Este diagrama solucionaría la situacion que se presenta en la historia de usuario 1, donde el usuario solicita algún artículo (ya sea con un tag, o por nombre) y el sistema le devuelve el artículo, además de tener el feedback de que su solicitud está en proceso. 
 
@@ -11,7 +12,8 @@ Este diagrama solucionaría la situacion que se presenta en la historia de usuar
 
 Diagrama:
 
-![Diagrama_HU2](https://github.com/user-attachments/assets/b97ec432-9edf-4bf7-be07-23abf6bb7081)
+![H2](https://github.com/user-attachments/assets/c8469577-cff5-4be5-a174-84569223140e)
+
 
 Este diagrama de secuencia muestra cómo un administrador accede a la sección de gestión de contenido para modificar o crear un artículo en la plataforma. En cada caso, el sistema actualiza la base de datos, envía confirmaciones, y muestra los cambios en tiempo real.
 
@@ -20,7 +22,8 @@ Este diagrama de secuencia muestra cómo un administrador accede a la sección d
 
 Diagrama:
 
-![image](https://github.com/user-attachments/assets/48af285e-008a-43df-b7fb-44a48004eb03)
+![H3](https://github.com/user-attachments/assets/29556927-7b41-4084-b815-7036c1215a3d)
+
 
 Este diagrama de secuencia representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
 
