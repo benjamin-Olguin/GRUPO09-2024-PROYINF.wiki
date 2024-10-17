@@ -20,11 +20,13 @@ Este diagrama de secuencia muestra cómo un administrador accede a la sección d
 ## [Historia de Usuario 3](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/2)
 
 Diagrama:
+![image](https://github.com/user-attachments/assets/9e228bb3-4bac-4166-9e62-c946d3a6e307)
 
 El colaborador puede enviar informes detallados sobre las tendencias y desarrollos del sector agrícola. El sistema verificará la validez de los informes y los actualizará en la base de datos. Además, si se detectan errores en el informe, el colaborador recibirá un feedback inmediato para corregirlos, garantizando que el contenido publicado sea preciso y relevante para los usuarios.
 
 ## [Historia de Usuario 4](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/issues/4)
 Diagrama:
+
 
 Este diagrama de secuencia representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
 
