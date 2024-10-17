@@ -28,8 +28,4 @@ Diagrama:
 Este diagrama de secuencia representa cómo un colaborador envía un informe sobre un tema asignado. El sistema verifica el contenido y actualiza la base de datos si es correcto. Si se detectan errores, se notifica al colaborador para que realice correcciones y luego se actualiza la base de datos con la información corregida.
 
 
-Diagrama:
 
-![image](https://github.com/user-attachments/assets/48af285e-008a-43df-b7fb-44a48004eb03)
-
-El redactor podrá crear artículos relacionados con los temas estratégicos proporcionados por el Ministerio de Agricultura. Esto garantizará que la información publicada en la plataforma esté alineada con los intereses y necesidades del sector agrícola, permitiendo un flujo de información relevante y actualizada para los usuarios.
