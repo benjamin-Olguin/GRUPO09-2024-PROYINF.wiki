@@ -20,7 +20,14 @@ MediaStack proporciona noticias en tiempo real y de archivo de múltiples fuente
 ### Ejemplo de URL Completa
 `GET http://api.mediastack.com/v1/news?access_key=YOUR_API_KEY&keywords=agriculture&languages=es&limit=5`
 
+## Respuesta (json):
+![repuesta 1](https://github.com/user-attachments/assets/192bb970-b86b-41f9-96fc-5c391007bd3a)
 
+## Código de Respuesta:
+- `200 OK`: Solicitud procesada exitosamente.
+- `401 Unauthorized`: Clave de API inválida.
+- `422 Unprocessable Entity`: Parámetros inválidos.
+- `429 Too Many Request`s: Límite de solicitudes alcanzado.
 
 
 ### Colaboradores
