@@ -2,6 +2,7 @@
 
 ## Descripción
 MediaStack proporciona noticias en tiempo real y de archivo de múltiples fuentes, en varios idiomas y con categorías específicas como negocios, agricultura, clima, entre otras. Es ideal para enriquecer boletines con contenido reciente y categorizado.
+- URL: https://mediastack.com/
 
 ## Endpoint Principal
 ### `GET /v1/news`
