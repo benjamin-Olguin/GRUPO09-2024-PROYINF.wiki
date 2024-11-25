@@ -22,7 +22,7 @@ usabilidad y accesibilidad para personas especializadas y sin conocimiento, con 
 
 # Resultado del proyecto
 Consideramos que el proyecto esta todavía en una fase muy inicial, ya que fue complejo de abarcar, la inexperiencia en este tipo de aplicaciones y la existencia de recursos como API, que previo a este ramo, no teníamos conocimiento total de como son capaces de ayudarnos para lograr un objetivo en común usando diferentes micro servicios, en un inicio se nos vio complicado el pensar en tener que elaborar todo el servicio (sistema monolítico), programar una IA nos preocupo un tanto, pero al tener este nuevo conocimiento tenemos de microservicios, podríamos a futuro lograr generar en boletín eficazmente si logramos gestiona y aplicar bien las 3 API que documentamos que no pudimos implementar hasta ahora.
-tenemos un esqueleto inicial de las necesidades que no expreso el cliente que a futuro podría lograr los requerimientos que el expreso.
+Tenemos un esqueleto inicial de las necesidades que nos expreso el cliente que a futuro podría lograr los requerimientos finales.
 
 # Video Proyecto final
 * [Video proyecto final]()
