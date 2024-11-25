@@ -123,4 +123,4 @@ AMIS proporciona información de mercados agrícolas globales, como precios de a
 ## Generación de un Boletín sobre “Técnicas de Riego por crisis hídrica en Petorca”
 - **MediaStack API**: Proporciona artículos recientes sobre innovaciones en riego, sostenibilidad o métodos eficientes.
 - **Climate Data Store API**: Muestra datos sobre precipitaciones recientes y cómo afectan las técnicas de riego en determinadas regiones.
-- **AMIS API**: Detalla precios de productos agrícolas relacionados con el tema (ej., maíz o
+- **AMIS API**: Detalla precios de productos agrícolas relacionados con el tema y su impacto en el mercado debido a cambios climáticos.
