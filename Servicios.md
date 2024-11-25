@@ -29,9 +29,60 @@ MediaStack proporciona noticias en tiempo real y de archivo de múltiples fuente
 - `422 Unprocessable Entity`: Parámetros inválidos.
 - `429 Too Many Request`s: Límite de solicitudes alcanzado.
 
+# Climate Data Store API (Copernicus)
 
-### Colaboradores
-Los colaboradores tienen un rol intermedio, con acceso ampliado en comparación con los usuarios normales. Estos usuarios pueden **crear nuevos boletines** y, adicionalmente, tienen la capacidad de **editar boletines preexistentes** en la plataforma. Este rol es ideal para usuarios que participan activamente en la generación y mantenimiento de contenido relevante para la comunidad, asegurando que la información esté siempre actualizada y sea de alta calidad.
+## Descripción
+Copernicus Proporciona acceso a datos climáticos globales, incluyendo temperaturas, precipitaciones, humedad del suelo y proyecciones climáticas. Ideal para incluir análisis y predicciones relacionadas con el cambio climático en boletines agrícolas.
+- URL: https://cds.climate.copernicus.eu/
 
-### Administradores
-Los administradores poseen el rol más avanzado y tienen acceso a funciones de gestión de la plataforma. Pueden **cambiar los roles de otros usuarios**, gestionando así los permisos de acceso y capacidades dentro de la aplicación. Los administradores garantizan el buen funcionamiento de la plataforma, manteniendo una estructura organizada y asegurando que cada usuario cuente con los permisos adecuados para sus actividades.
+##Endpoint Principal
+### `GET /api/v2/resources/{resource_id}`
+**Descripción:** Recupera datos de recursos climáticos específicos.
+
+**Parámetros:**
+- `resource_id`: (obligatorio) Identificador único del conjunto de datos (ej., “reanalysis-era5-single-levels”).
+- `variable`: Variables específicas a obtener (ej., "precipitation", "temperature_2m").
+- `time_range`: Rango de tiempo para los datos (ej., “2024-01-01/2024-11-30”).
+- `area`: Área geográfica delimitada (ej., coordenadas [lat_min, lon_min, lat_max, lon_max]).
+- `format`: Formato del resultado (ej., JSON o CSV).
+
+### Ejemplo de URL Completa
+`GET https://cds.climate.copernicus.eu/api/v2/resources/reanalysis-era5-single-levels?variable=temperature_2m&time_range=2024-01-01/2024-11-30&area=50,-10,60,10&format=JSON
+`
+
+## Respuesta (json):
+![respuesta 2](https://github.com/user-attachments/assets/4a5d6bf8-b75e-418a-b230-835ea5c0c124)
+
+## Código de Respuesta:
+- `200 OK`: Datos recuperados exitosamente.
+- `400 Bad Request`: Parámetros inválidos.
+- `401 Unauthorized`: Clave de API inválida o falta de autenticación.
+- `404 Not Found: Recurso no disponible.
+
+#Agriculture Market Information System (AMIS) API
+
+## Descripción
+AMIS proporciona información de mercados agrícolas globales, como precios de alimentos, producción, oferta y demanda. Es útil para boletines sobre comercio agrícola y análisis de mercados.
+- URL: http://www.amis-outlook.org/
+
+##Endpoint Principal
+### `GET /amis/api/market-outlook`
+**Descripción:**  Recupera datos del panorama de mercados agrícolas, como precios, consumo y oferta global.
+
+**Parámetros:**
+- `commodity`: Tipo de producto agrícola (ej., “wheat”, “maize”).
+- `country`: País o región específica (opcional).
+- `time_period`: Rango de fechas (ej., “2024-01:2024-11”).
+
+### Ejemplo de URL Completa
+`GET https://amis-outlook.org/amis/api/market-outlook?commodity=wheat&time_period=2024-01:2024-11
+`
+
+## Respuesta (json):
+![Respuesta 3](https://github.com/user-attachments/assets/79f39d14-59ce-40c7-aa47-f242fcd9beeb)
+
+## Código de Respuesta:
+- `200 OK`: Datos recuperados exitosamente.
+- `400 Bad Request`: Parámetros inválidos.
+- `403 Forbidden`: Acceso denegado.
+- `404 Not Found: Recurso no disponible.
