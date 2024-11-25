@@ -25,3 +25,4 @@ Consideramos que el proyecto esta todavía en una fase muy inicial, ya que fue c
 tenemos un esqueleto inicial de las necesidades que no expreso el cliente que a futuro podría lograr los requerimientos que el expreso.
 
 # Video Proyecto final
+* [Video proyecto final]()
