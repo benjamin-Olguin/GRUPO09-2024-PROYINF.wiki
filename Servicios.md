@@ -1,3 +1,10 @@
+se documentaron 3 servicios para la recopilación de información:
+ | **API**               | **Caso de Uso Principal**                  | **Ventajas**                                                                                 |
+|------------------------|--------------------------------------------|---------------------------------------------------------------------------------------------|
+| **MediaStack API**     | Noticias agrícolas y sostenibilidad.      | Amplia cobertura de noticias en tiempo real, personalizable por región e idioma.           |
+| **Climate Data Store** | Análisis de impacto climático en agricultura. | Acceso a datos detallados y confiables sobre clima y proyecciones futuras.                 |
+| **AMIS API**           | Información de mercados agrícolas globales. | Datos económicos precisos para decisiones de mercado agrícola.                             |
+
 # MediaStack API
 
 ## Descripción
