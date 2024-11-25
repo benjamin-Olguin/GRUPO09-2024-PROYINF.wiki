@@ -34,7 +34,7 @@ MediaStack proporciona noticias en tiempo real y de archivo de múltiples fuente
 - `200 OK`: Solicitud procesada exitosamente.
 - `401 Unauthorized`: Clave de API inválida.
 - `422 Unprocessable Entity`: Parámetros inválidos.
-- `429 Too Many Request`s: Límite de solicitudes alcanzado.
+- `429 Too Many Request`: Límite de solicitudes alcanzado.
 
 # Climate Data Store API (Copernicus)
 
@@ -64,9 +64,9 @@ Copernicus Proporciona acceso a datos climáticos globales, incluyendo temperatu
 - `200 OK`: Datos recuperados exitosamente.
 - `400 Bad Request`: Parámetros inválidos.
 - `401 Unauthorized`: Clave de API inválida o falta de autenticación.
-- `404 Not Found: Recurso no disponible.
+- `404 Not Found`: Recurso no disponible.
 
-#Agriculture Market Information System (AMIS) API
+# Agriculture Market Information System (AMIS) API
 
 ## Descripción
 AMIS proporciona información de mercados agrícolas globales, como precios de alimentos, producción, oferta y demanda. Es útil para boletines sobre comercio agrícola y análisis de mercados.
@@ -92,4 +92,4 @@ AMIS proporciona información de mercados agrícolas globales, como precios de a
 - `200 OK`: Datos recuperados exitosamente.
 - `400 Bad Request`: Parámetros inválidos.
 - `403 Forbidden`: Acceso denegado.
-- `404 Not Found: Recurso no disponible.
+- `404 Not Found`: Recurso no disponible.
