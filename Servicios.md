@@ -17,6 +17,7 @@ MediaStack proporciona noticias en tiempo real y de archivo de múltiples fuente
 - `sort`: Orden de resultados (ej. "popularity", "published_desc").
 
 ### Ejemplo de URL Completa
+```http
 GET http://api.mediastack.com/v1/news?access_key=YOUR_API_KEY&keywords=agriculture&languages=es&limit=5 
 
 
