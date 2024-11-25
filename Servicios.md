@@ -5,7 +5,8 @@ MediaStack proporciona noticias en tiempo real y de archivo de múltiples fuente
 URL: https://mediastack.com/
 
 ### Endpoint Principal
-GET/v1/news**
+**GET /v1/news**
+*Descripción: Permite buscar noticias de acuerdo a palabras clave, idiomas, regiones, fuentes, y categorías.
 
 Los usuarios normales pueden registrarse en la plataforma y crear boletines para su propio uso personal. Además, tienen la capacidad de visualizar y leer boletines publicados por otros usuarios, promoviendo la interacción y el intercambio de información dentro de la comunidad. Sin embargo, los usuarios normales no poseen permisos para editar boletines de otros usuarios ni realizar modificaciones en el sistema.
 
