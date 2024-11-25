@@ -93,3 +93,34 @@ AMIS proporciona información de mercados agrícolas globales, como precios de a
 - `400 Bad Request`: Parámetros inválidos.
 - `403 Forbidden`: Acceso denegado.
 - `404 Not Found`: Recurso no disponible.
+
+# Configuración de servicios:
+
+## Frecuencia de Ejecución
+- **MediaStack API**: La API se consulta antes de la generación de cada boletín para obtener noticias recientes sobre temas como sostenibilidad, técnicas agrícolas, y eventos relevantes. Los resultados están filtrados por idioma y región para garantizar relevancia.
+- **Climate Data Store API**: Los datos climáticos se extraen periódicamente, asegurando que las proyecciones y el análisis del impacto climático sean actuales y útiles para el boletín.
+- **AMIS API**: Los datos de mercados agrícolas se actualizan de acuerdo con el ciclo del boletín para incluir información económica reciente como precios de alimentos, producción global y consumo.
+
+## Integración en el Boletín
+- **MediaStack API**: Los artículos extraídos se formatean automáticamente, incluyendo título, resumen breve, enlace al artículo completo y fuente. Se seleccionan hasta cinco artículos por tema, como “Técnicas de Riego” o “Sostenibilidad en Agricultura”.
+- **Climate Data Store API**: Los datos climáticos relevantes, como temperaturas promedio, precipitaciones y proyecciones futuras, se incluyen en secciones específicas del boletín, con gráficos o tablas generados automáticamente.
+- **AMIS API**: Los datos de precios, oferta y demanda de productos agrícolas se integran como tablas o resúmenes analíticos, facilitando la comprensión de las tendencias del mercado.
+
+## Manejo de Errores
+- **MediaStack API**: Si no se encuentran noticias relevantes o ocurre un error, se enviará una alerta para que el equipo edite manualmente la sección de noticias del boletín.
+- **Climate Data Store API**: En caso de errores en la extracción de datos, se utiliza el último conjunto de datos disponible mientras se notifica al equipo.
+- **AMIS API**:Si los datos de mercado no están disponibles, se incluye una nota en el boletín indicando que la información no pudo ser actualizada.
+
+# Criterios de Aceptación:
+
+## Relevancia del Contenido
+- **MediaStack API**: Los artículos deben ajustarse a temas predefinidos, como “Sostenibilidad en la Agricultura” o “Eficiencia en el Riego”. Se verifican palabras clave y categorías antes de integrarlos.
+- **Climate Data Store API**: Los datos climáticos deben cubrir rangos temporales recientes o proyecciones específicas, directamente relacionadas con el contexto agrícola del boletín.
+- **AMIS API**: Los datos de precios, oferta y consumo deben ser pertinentes a los productos agrícolas destacados en el boletín.
+
+# Escenario de Uso:
+
+## Generación de un Boletín sobre “Técnicas de Riego por crisis hídrica en Petorca”
+- **MediaStack API**: Proporciona artículos recientes sobre innovaciones en riego, sostenibilidad o métodos eficientes.
+- **Climate Data Store API**: Muestra datos sobre precipitaciones recientes y cómo afectan las técnicas de riego en determinadas regiones.
+- **AMIS API**: Detalla precios de productos agrícolas relacionados con el tema (ej., maíz o
