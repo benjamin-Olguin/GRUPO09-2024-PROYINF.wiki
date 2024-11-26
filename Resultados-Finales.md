@@ -17,9 +17,11 @@
 ## cada usuario puede ver su perfil
 ![perfil usuario](https://github.com/user-attachments/assets/516424f8-c204-4da3-8dd6-13592a363423)
 ## se logro una pagina para gestionar boletines, donde se pueden editar y borrar los existentes (HU002)
-![gestion pdf 2](https://github.com/user-attachments/assets/e1d71c08-1c0f-491e-8fc9-0072e83c8e20)
-![editar escrito boletin](https://github.com/user-attachments/assets/63b91816-dd98-41c2-92fa-d87f5997dd71)
-![eliminar boletin](https://github.com/user-attachments/assets/9c45dd49-5b34-4041-9952-8bc1c89d4550)
+![Gestion de pdf](https://github.com/user-attachments/assets/86990678-481f-4b6e-b168-8acbca7bec08)
+![gestion pdf 2](https://github.com/user-attachments/assets/3c759dc3-f305-4350-b158-d7b6f457b758)
+![editar escrito boletin](https://github.com/user-attachments/assets/252baecd-c555-47d2-ae22-27807473e492)
+![eliminar boletin](https://github.com/user-attachments/assets/feac46b8-d32e-46ab-b714-afae73e4b182)
+
 ## confirmación cierre de sesión (HU007)
 ![pregunta cierre de sesion](https://github.com/user-attachments/assets/0fa081a9-3dce-417b-ad6d-b359e8a91abf)
 
