@@ -11,3 +11,5 @@ Los elementos trabajados son los siguientes:
 * [Diagramas de Secuencia](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Diagramas-de-Secuencia)
 
 * [Servicios](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Servicios)
+
+* [Resultados finales](https://github.com/benjamin-Olguin/GRUPO09-2024-PROYINF/wiki/Resultados-Finales)
