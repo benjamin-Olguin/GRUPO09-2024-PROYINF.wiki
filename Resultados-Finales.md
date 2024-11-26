@@ -34,4 +34,4 @@ Consideramos que el proyecto esta todavía en una fase muy inicial, ya que fue c
 Tenemos un esqueleto inicial de las necesidades que nos expreso el cliente que a futuro podría lograr los requerimientos finales.
 
 # Video Proyecto final
-* [Video proyecto final]()
+* [Video proyecto final](https://www.youtube.com/watch?v=_Pu3xev8Yaw)
