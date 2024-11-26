@@ -8,7 +8,7 @@
 ## se logro un inicio de sesión en que identifique un usuario existente además de que corresponda con la contraseña que se registro (HU005)
 ![iniciar sesion](https://github.com/user-attachments/assets/be39d0d6-b8fc-443e-a429-b05371f01dd0)
 ![Error contraseña](https://github.com/user-attachments/assets/4d8cbef9-1e3e-498e-8f15-9ae47ee7e294)
-## se logro 3 tipos de usuario administrador, colaborador, usuario (HU006,HU005 y HU001 )
+## se logro 3 tipos de usuario administrador, colaborador, usuario (HU006,HU005,HU004 y HU001 )
 ![admin](https://github.com/user-attachments/assets/0d5db234-4efa-45b9-a2ab-df981c73b705)
 ![colab](https://github.com/user-attachments/assets/e953eec1-d843-4540-982d-878f15f98a10)
 ![User](https://github.com/user-attachments/assets/917f1c6b-be89-43a9-90c0-e002dc813e18)
